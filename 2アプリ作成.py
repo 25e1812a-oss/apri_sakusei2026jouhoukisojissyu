@@ -2,7 +2,7 @@ import streamlit as st
 from PIL import Image
 import pandas as pd
 st.title('お出かけスポット診断')
-st.write('今の気分と元気度から、長野・善光寺周辺のおすすめスポットを提案します！')
+st.write('今の体力と気分から、長野・善光寺周辺のおすすめスポットを提案します！')
 
 name = st.text_input('ニックネームを入力してね')
 condition = st.slider('今の体力はどのぐらいある？', 0, 100, 50)
@@ -44,5 +44,5 @@ if button:
         df = pd.DataFrame([[36.6828, 138.1812]], columns=['lat', 'lon'])
         st.map(df)
 
-        
+
 st.write(name +' さん、いってらっさい！長野を堪能できますように！')
