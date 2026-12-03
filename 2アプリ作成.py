@@ -17,7 +17,7 @@ if button:
     if mood == 'のんびりカフェ':
         st.write('【おすすめ】ルビーの靴～シーズンを楽しめるせいろとかき氷のお店～')
         img = Image.open('138644_0.jpg')
-        st.image(img, caption='ドライフラワーの装飾が素敵なカフェ', use_column_width=True)
+        st.image(img, caption='ドライフラワーの装飾が素敵なカフェ')
         # 善光寺周辺（[36.64, 138.19]付近）のカフェ候補マップ
         df = pd.DataFrame([[36.6491, 138.1902]], columns=['lat', 'lon'])
         st.map(df)
@@ -25,21 +25,21 @@ if button:
     if mood == 'アクティブに散策':
         st.write('【おすすめ】善光寺・仲見世通り食べ歩き')
         img = Image.open('138647.jpg')
-        st.image(img, caption='親機やソフトクリームを楽しみながら散策', use_column_width=True)
+        st.image(img, caption='親機やソフトクリームを楽しみながら散策')
         df = pd.DataFrame([[36.6615, 138.1877]], columns=['lat', 'lon'])
         st.map(df)
 
     if mood == '美味しいグルメ':
         st.write('【おすすめ】食堂　スワロウ')
         img = Image.open('138645_0.jpg')
-        st.image(img, caption='地元の美味しいものを満喫', use_column_width=True)
+        st.image(img, caption='地元の美味しいものを満喫')
         df = pd.DataFrame([[36.6507, 138.1843]], columns=['lat', 'lon'])
         st.map(df)
 
     if mood == '絶景・写真映え':
         st.write('【おすすめ】地附山公園')
         img = Image.open('138646.jpg')
-        st.image(img, caption='長野市街地を一望できる場所', use_column_width=True)
+        st.image(img, caption='長野市街地を一望できる場所')
         df = pd.DataFrame([[36.6755, 138.1911]], columns=['lat', 'lon'])
         st.map(df)
 
