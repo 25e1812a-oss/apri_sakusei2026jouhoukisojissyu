@@ -13,7 +13,6 @@ button = left_column.button('診断結果を見てみよう！')
 
 if button:
     right_column.write(name + 'さんの診断結果はこちら！')
-    right_column.write('体力：', condition)
 
     if mood == 'のんびりカフェ':
         st.write('【おすすめ】ルビーの靴～シーズンを楽しめるせいろとかき氷のお店～')
